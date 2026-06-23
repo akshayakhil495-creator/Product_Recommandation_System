@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category,Brand,Price,Rating,Reviews
+P101,Wireless Mouse,Electronics,Logitech,799,4.8,1520
+P102,Gaming Mouse,Electronics,Razer,2499,4.7,980
+P103,Bluetooth Speaker,Electronics,JBL,2999,4.6,750
+P104,Noise Cancelling Headphones,Electronics,Sony,8999,4.9,1200
+P105,Mechanical Keyboard,Electronics,Redragon,3499,4.5,640
+P106,Laptop Backpack,Fashion,Wildcraft,1499,4.4,890
+P107,Running Shoes,Fashion,Adidas,4999,4.8,1650
+P108,Casual Shoes,Fashion,Puma,2999,4.5,870
+P109,Sports Watch,Fashion,Noise,3999,4.3,520
+P110,Water Bottle,Home,Milton,499,4.7,920
+P111,Vacuum Cleaner,Home,Eureka Forbes,6999,4.4,410
+P112,Coffee Maker,Home,Philips,4599,4.6,350
+P113,Air Fryer,Home,Prestige,5999,4.5,620
+P114,Office Chair,Furniture,Green Soul,8999,4.8,780
+P115,Study Table,Furniture,DeckUp,5499,4.3,430
+P116,Bookshelf,Furniture,AmazonBasics,3999,4.4,290
+P117,Smartphone,Electronics,Samsung,24999,4.8,2100
+P118,Tablet,Electronics,Lenovo,17999,4.5,860
+P119,Smart TV,Electronics,LG,39999,4.7,940
+P120,Fitness Band,Fashion,Mi,2999,4.4,1350
